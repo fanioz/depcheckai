@@ -1,0 +1,42 @@
+{
+  "name": "depcheckai",
+  "version": "1.0.0",
+  "description": "AI-powered CLI that analyzes package.json and lockfile to identify dependency issues",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "depcheckai": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "depcheck",
+    "dependency",
+    "audit",
+    "unused",
+    "unmaintained",
+    "security",
+    "ai",
+    "cli",
+    "npm",
+    "package-json"
+  ],
+  "author": "fanioz",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0"
+  }
+}
