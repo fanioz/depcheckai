@@ -7,7 +7,7 @@ import { analyze, formatResults, removeUnused, type PackageJson } from "./analyz
 const program = new Command();
 
 program
-  .name("depcheckai")
+  .name("depcheck-ai")
   .description("AI-powered dependency auditor — find unused, unmaintained, and risky dependencies")
   .version("1.0.0")
   .option("--json", "Output results as JSON", false)

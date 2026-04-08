@@ -1,29 +1,29 @@
-# depcheckai
+# depcheck-ai
 
 AI-powered CLI that analyzes your `package.json` and lockfile to identify dependency issues.
 
-`depcheck` only finds unused deps — **depcheckai** detects unmaintained packages, security risks, size impact, and recommends actions.
+`depcheck` only finds unused deps — **depcheck-ai** detects unmaintained packages, security risks, size impact, and recommends actions.
 
 ## Install
 
 ```bash
-npx depcheckai
+npx depcheck-ai
 ```
 
 ## Usage
 
 ```bash
 # Analyze dependencies in current directory
-npx depcheckai
+npx depcheck-ai
 
 # Analyze a specific project
-npx depcheckai --path /path/to/project
+npx depcheck-ai --path /path/to/project
 
 # JSON output for CI pipelines
-npx depcheckai --json
+npx depcheck-ai --json
 
 # Auto-remove unused dependencies
-npx depcheckai --fix
+npx depcheck-ai --fix
 ```
 
 ## What It Checks
@@ -41,7 +41,7 @@ npx depcheckai --fix
 - **`depcheck`** only finds unused deps — no security or maintenance analysis
 - **`npm audit`** only checks CVEs — no unused dep detection or maintenance scoring
 - **`bundlephobia`** requires manual lookups — no bulk project scanning
-- **`depcheckai`** combines all of the above in one fast scan
+- **`depcheck-ai`** combines all of the above in one fast scan
 
 ## Exit Codes
 
@@ -54,7 +54,7 @@ npx depcheckai --fix
 ```yaml
 # GitHub Actions
 - name: Check dependencies
-  run: npx depcheckai --json
+  run: npx depcheck-ai --json
 ```
 
 ## License

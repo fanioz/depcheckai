@@ -1,11 +1,11 @@
 {
-  "name": "depcheckai",
+  "name": "depcheck-ai",
   "version": "1.0.0",
   "description": "AI-powered CLI that analyzes package.json and lockfile to identify dependency issues",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "depcheckai": "dist/index.js"
+    "depcheck-ai": "dist/index.js"
   },
   "files": [
     "dist"
